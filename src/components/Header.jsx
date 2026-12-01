@@ -13,7 +13,13 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="bar">
-        <a className="logo gold" href="#inicio">{restaurant.name}</a>
+        <a className="logo-link" href="#inicio">
+          <img
+            src="/images/logo.jpg"
+            alt="Mi Nono, restaurante"
+            className="logo-img"
+          />
+        </a>
         <a className="btn" href={restaurant.whatsapp}>Reservar</a>
       </div>
       <nav>

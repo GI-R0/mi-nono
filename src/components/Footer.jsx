@@ -5,7 +5,13 @@ export default function Footer() {
     <footer id="contacto">
       <div className="fgrid">
         <div>
-          <a className="logo gold" href="#inicio">{restaurant.name}</a>
+          <a className="logo-link" href="#inicio">
+            <img
+              src="/images/logo.jpg"
+              alt="Mi Nono, restaurante"
+              className="footer-logo"
+            />
+          </a>
           <p>Cocina española con identidad propia, a la brasa y con producto fresco del mar.</p>
         </div>
         <div>
