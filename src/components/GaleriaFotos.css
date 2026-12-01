@@ -1,0 +1,113 @@
+.galeria-box {
+  margin-top: 2.75rem;
+  padding: 2rem;
+  border-radius: 14px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.15));
+  background: var(--surface, rgba(255, 255, 255, 0.03));
+}
+
+.galeria-cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.galeria-cabecera h2 {
+  margin: 0.25rem 0 0;
+}
+
+.galeria-input-oculto {
+  display: none;
+}
+
+.galeria-btn {
+  padding: 0.8rem 1.4rem;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent, #d97706);
+  color: var(--btn-text, #ffffff);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.galeria-btn:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.galeria-vacia {
+  padding: 2.25rem 1.5rem;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px dashed var(--border, rgba(255, 255, 255, 0.24));
+  opacity: 0.85;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.galeria-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.14));
+  background: var(--bg, rgba(0, 0, 0, 0.2));
+}
+
+.galeria-card img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.galeria-card-pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+.galeria-card-nombre {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0.85;
+}
+
+.galeria-btn-borrar {
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  border: 1px solid rgba(220, 38, 38, 0.55);
+  background: rgba(220, 38, 38, 0.18);
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.galeria-btn-borrar:hover {
+  background: rgba(220, 38, 38, 0.32);
+}
+
+@media (max-width: 640px) {
+  .galeria-box {
+    padding: 1.4rem;
+  }
+
+  .galeria-btn {
+    width: 100%;
+  }
+}

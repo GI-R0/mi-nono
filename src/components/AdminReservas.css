@@ -1,0 +1,295 @@
+.admin-box {
+  margin: 3.5rem auto 4.5rem;
+  padding: 2.5rem;
+  border-radius: 16px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.16));
+  background: var(--surface, rgba(255, 255, 255, 0.03));
+}
+
+.admin-header {
+  margin-bottom: 2.25rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border, rgba(255, 255, 255, 0.12));
+}
+
+.admin-header h2 {
+  margin-top: 0.4rem;
+  margin-bottom: 0;
+}
+
+.admin-login {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 460px;
+  margin: 1rem 0 1.5rem;
+  padding: 2rem;
+  border-radius: 14px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.14));
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.admin-panel-filtros {
+  padding: 1.85rem;
+  margin-bottom: 2.75rem;
+  border-radius: 14px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.14));
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.admin-filtros {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 1.75rem;
+}
+
+.admin-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.admin-campo label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text, inherit);
+}
+
+.admin-campo input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.2));
+  background: var(--bg, rgba(0, 0, 0, 0.25));
+  color: var(--text, inherit);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-campo input:focus {
+  outline: none;
+  border-color: var(--accent, #d97706);
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.2);
+}
+
+.admin-botones {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.admin-btn {
+  padding: 0.8rem 1.4rem;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent, #d97706);
+  color: var(--btn-text, #ffffff);
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.admin-btn:hover:not(:disabled) {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.admin-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.admin-btn--secundario {
+  background: transparent;
+  color: var(--text, inherit);
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.24));
+}
+
+.admin-btn--secundario:hover:not(:disabled) {
+  border-color: var(--accent, #d97706);
+}
+
+.admin-resultados {
+  margin-top: 1.5rem;
+  padding-top: 0.5rem;
+}
+
+.admin-total {
+  margin: 0 0 1.35rem;
+  font-size: 0.95rem;
+  opacity: 0.88;
+}
+
+.admin-aviso-ok {
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1.05rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  background: rgba(22, 163, 74, 0.16);
+  border: 1px solid rgba(22, 163, 74, 0.5);
+}
+
+.admin-tabla-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.14));
+}
+
+.admin-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.92rem;
+}
+
+.admin-tabla th,
+.admin-tabla td {
+  padding: 1rem 1.15rem;
+  border-bottom: 1px solid var(--border, rgba(255, 255, 255, 0.1));
+  white-space: nowrap;
+}
+
+.admin-tabla th {
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.admin-tabla tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-tabla tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.admin-notas {
+  white-space: normal;
+  min-width: 170px;
+  max-width: 260px;
+}
+
+.admin-estado {
+  display: inline-block;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  background: rgba(217, 119, 6, 0.18);
+  border: 1px solid rgba(217, 119, 6, 0.45);
+}
+
+.admin-estado--confirmada {
+  background: rgba(22, 163, 74, 0.18);
+  border-color: rgba(22, 163, 74, 0.5);
+}
+
+.admin-estado--cancelada {
+  background: rgba(220, 38, 38, 0.18);
+  border-color: rgba(220, 38, 38, 0.5);
+}
+
+.admin-acciones-fila {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.admin-btn-mini {
+  padding: 0.45rem 0.85rem;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-btn-mini:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+}
+
+.admin-btn-mini:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.admin-btn-mini:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.admin-btn-mini--confirmar {
+  background: rgba(22, 163, 74, 0.22);
+  border-color: rgba(22, 163, 74, 0.65);
+  color: inherit;
+}
+
+.admin-btn-mini--confirmar:hover:not(:disabled) {
+  background: rgba(22, 163, 74, 0.34);
+}
+
+.admin-btn-mini--cancelar {
+  background: rgba(220, 38, 38, 0.22);
+  border-color: rgba(220, 38, 38, 0.65);
+  color: inherit;
+}
+
+.admin-btn-mini--cancelar:hover:not(:disabled) {
+  background: rgba(220, 38, 38, 0.34);
+}
+
+.admin-btn-mini--pendiente {
+  background: rgba(217, 119, 6, 0.18);
+  border-color: rgba(217, 119, 6, 0.55);
+  color: inherit;
+}
+
+.admin-btn-mini--pendiente:hover:not(:disabled) {
+  background: rgba(217, 119, 6, 0.3);
+}
+
+.admin-error {
+  margin-top: 1.5rem;
+  padding: 0.9rem 1.15rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  background: rgba(220, 38, 38, 0.16);
+  border: 1px solid rgba(220, 38, 38, 0.5);
+}
+
+@media (max-width: 640px) {
+  .admin-box {
+    margin: 2rem auto 3rem;
+    padding: 1.5rem;
+  }
+
+  .admin-login,
+  .admin-panel-filtros {
+    padding: 1.35rem;
+  }
+
+  .admin-filtros {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .admin-botones {
+    gap: 0.85rem;
+  }
+
+  .admin-btn {
+    flex: 1 1 auto;
+  }
+}

@@ -1,0 +1,112 @@
+.reserva-box {
+  margin-top: 2.5rem;
+  padding: 1.75rem;
+  border-radius: 14px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.14));
+  background: var(--surface, rgba(255, 255, 255, 0.03));
+}
+
+.reserva-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.reserva-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.reserva-campo--full {
+  grid-column: 1 / -1;
+}
+
+.reserva-campo label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text, inherit);
+}
+
+.reserva-campo input,
+.reserva-campo textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.7rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.18));
+  background: var(--bg, rgba(0, 0, 0, 0.25));
+  color: var(--text, inherit);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reserva-campo input:focus,
+.reserva-campo textarea:focus {
+  outline: none;
+  border-color: var(--accent, #d97706);
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.18);
+}
+
+.reserva-acciones {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 0.25rem;
+}
+
+.reserva-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent, #d97706);
+  color: var(--btn-text, #ffffff);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.reserva-btn:hover:not(:disabled) {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.reserva-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.reserva-msg {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+}
+
+.reserva-msg--ok {
+  background: rgba(22, 163, 74, 0.15);
+  border: 1px solid rgba(22, 163, 74, 0.45);
+}
+
+.reserva-msg--error {
+  background: rgba(220, 38, 38, 0.15);
+  border: 1px solid rgba(220, 38, 38, 0.45);
+}
+
+@media (max-width: 640px) {
+  .reserva-box {
+    padding: 1.25rem;
+  }
+
+  .reserva-form {
+    grid-template-columns: 1fr;
+  }
+
+  .reserva-btn {
+    width: 100%;
+  }
+}
